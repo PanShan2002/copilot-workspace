@@ -1,0 +1,3 @@
+# Copilot Workspace
+
+Reference page.
